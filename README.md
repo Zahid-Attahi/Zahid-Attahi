@@ -47,15 +47,15 @@ Computer Science student at the University at Albany passionate about software d
 </p>
 
 
+
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Zahid-Attahi&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true"
-    alt="GitHub Contribution Graph"
-  />
+  <img width="100%"
+       src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Zahid-Attahi&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true"
+       alt="GitHub Contribution Graph" />
 </p>
+
 
 
 ### 💭 Dev Quote
